@@ -8,6 +8,7 @@ local linters = new Mapping<String, Step> {
     shell = null
     fix = "pkl format --write {{ files }}"
   }
+  ["astro"] = Builtins.astro
 }
 
 hooks {
