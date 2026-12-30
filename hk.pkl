@@ -23,4 +23,9 @@ hooks {
     stash = "git"
     steps = linters
   }
+  ["commit-msg"] {
+    steps {
+      ["commit"] = Builtins.check_conventional_commit
+    }
+  }
 }
