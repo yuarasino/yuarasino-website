@@ -36,6 +36,8 @@ local linters = new Mapping<String, Step> {
         "**/*.mdx",
       )
   }
+  ["pinact"] = Builtins.pinact
+  ["arbitre"] = Builtins.arbitre
 }
 
 hooks {

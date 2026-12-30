@@ -1,6 +1,8 @@
 [tools]
+"github:jdx/arbitre" = "3.2.0"
 hk = "2.19.0"
 node = "26.15.1"
+pinact = "5.0.2"
 pkl = "0.33.1"
 pnpm = "12.31.0"
 
