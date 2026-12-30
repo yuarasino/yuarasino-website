@@ -8,7 +8,15 @@ local linters = new Mapping<String, Step> {
     shell = null
     fix = "pkl format --write {{ files }}"
   }
-  ["astro"] = Builtins.astro
+  ["astro"] = (Builtins.astro) {
+    glob =
+      List(
+        "**/*.ts",
+        "**/*.tsx",
+        "**/*.astro",
+        "**/tsconfig.json",
+      )
+  }
   ["biome"] = (Builtins.biome) {
     glob =
       List(
