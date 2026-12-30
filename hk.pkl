@@ -1,0 +1,26 @@
+amends "hk:/Config.pkl"
+
+import "hk:/Builtins.pkl"
+
+local linters = new Mapping<String, Step> {
+  ["mise"] = Builtins.mise
+  ["pkl"] = (Builtins.pkl_format) {
+    shell = null
+    fix = "pkl format --write {{ files }}"
+  }
+}
+
+hooks {
+  ["check"] {
+    steps = linters
+  }
+  ["fix"] {
+    fix = true
+    steps = linters
+  }
+  ["pre-commit"] {
+    fix = true
+    stash = "git"
+    steps = linters
+  }
+}
