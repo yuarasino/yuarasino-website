@@ -17,7 +17,10 @@
   "assist": {
     "enabled": true,
     "actions": {
-      "preset": "recommended"
+      "preset": "recommended",
+      "source": {
+        "useSortedProperties": "on"
+      }
     }
   },
   "formatter": {
