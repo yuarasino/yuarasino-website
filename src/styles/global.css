@@ -2,3 +2,4 @@
 
 @import "./_theme.css" layer(theme);
 @import "./_reset.css" layer(reset);
+@import "./_base.css" layer(base);

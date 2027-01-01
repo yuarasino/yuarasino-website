@@ -1,4 +1,5 @@
 :root {
   --color-primary: oklch(65.6% 0.241 354.308);
   --color-secondary: oklch(62.3% 0.214 259.815);
+  --font-sans: var(--font-m-plus-u), sans-serif;
 }
